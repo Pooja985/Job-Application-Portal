@@ -16,6 +16,10 @@ app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+app.get("/", (req, res) => {
+  res.send("Job Application Portal API is running ");
+});
+
 app.use("/api/auth", authRoutes);
 app.use("/api/jobs", jobRoute);
 app.use("/api/applications", applications);

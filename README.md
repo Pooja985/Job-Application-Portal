@@ -87,3 +87,6 @@ JWT_SECRET=your_jwt_secret
 - Resume file validation (type & size)
 
 ---
+
+Note: This is a backend-only REST API.
+There is no frontend UI. APIs can be tested using Postman.
